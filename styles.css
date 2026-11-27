@@ -237,6 +237,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .timeline-item h4 { margin: 0 0 4px; color: #e5e9ef; font-size: 12px; font-weight: 600; }
 .timeline-item p { margin: 0; color: var(--muted); font-size: 11px; }
 .timeline-item .timeline-description { margin-top: 9px; color: var(--subtle); line-height: 1.7; }
+.certificate-title { margin-top: 30px; }
+.certificate-figure { margin: 0; }
+.certificate-link { display: block; width: fit-content; max-width: 100%; }
+.certificate-image { display: block; width: min(100%, 360px); height: auto; border: 1px solid var(--line); border-radius: 7px; }
+.certificate-caption { margin-top: 9px; color: var(--muted); font-size: 10px; }
 .resume-link { margin-top: 12px; }
 
 .contact { padding-top: 60px; padding-bottom: 116px; }
